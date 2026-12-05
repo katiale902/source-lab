@@ -8,6 +8,42 @@ Understand how a browser retrieves a webpage and distinguish clients, servers, D
 ## Foundations
 The internet is a network of interconnected networks. The web is a service that uses the internet to exchange resources. A browser is a client; a server responds to requests. DNS resolves domain names to records such as IP addresses. HTTP defines requests and responses; HTTPS protects HTTP traffic in transit using TLS. HTML describes page structure, CSS presentation and JavaScript behavior. A backend handles server-side logic and may access a database.
 
+## Visual guide
+
+```mermaid
+flowchart TD
+ A[Browser enters URL] --> B[Resolve domain if needed]
+ B --> C[Connect to server]
+ C --> D[HTTP request]
+ D --> E[HTTP response]
+ E --> F[Browser renders HTML CSS and JavaScript]
+```
+
+This is a simplified sequence; HTTPS uses TLS, and caching can skip steps.
+
+| Technology | Everyday analogy | Example |
+|---|---|---|
+| HTML | House structure | Headline and paragraph |
+| CSS | Interior design | Typeface, color and spacing |
+| JavaScript | Functional controls | Button changes the theme |
+
+## Mobile supplement: cinematic editorial playground
+
+[View the playground source](playground.html). Download the HTML file and open it in a browser that executes local HTML, or use a trusted HTML editor. GitHub's normal file viewer displays source rather than running it. No hosting has been configured.
+
+The playground lets you change headline content, typeface, font size, alignment, italics and theme, and see the resulting HTML and CSS. Predict, change one setting, observe, and explain. For example, changing Georgia to Helvetica changes the visual character without changing the headline's meaning.
+
+```css
+#headline {
+  font-family: Georgia, serif;
+  font-size: 34px;
+}
+```
+
+Try replacing Georgia with Helvetica and the fallback serif with sans-serif. Then change only 34px to 44px and observe wrapping. Fonts vary by device.
+
+This is an optional preview of later HTML, CSS and JavaScript lessons, not a requirement to master those languages today. Complete the desktop network investigation when a computer is available.
+
 ## Tools
 A desktop browser (Chrome, Edge or Firefox), its built-in developer tools, and GitHub. No installations or coding required.
 
