@@ -1,0 +1,29 @@
+name: Verify Source Lab
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Dashboard syntax
+        run: node --check dashboard.js
+      - name: Checkout reference API
+        run: node --test cases/003-broken-checkout/tests/api.test.cjs
+      - name: Database reference repair
+        working-directory: cases/004-database-inconsistency
+        run: python -m unittest discover -s tests -v
+      - name: Account isolation reference
+        working-directory: cases/005-unauthorized-account-access
+        run: python -m unittest discover -s solution -v
