@@ -33,6 +33,19 @@ Case 003's starter already validates quantity and re-enables the button, so thos
 
 Loading `starter/fixture.sql` in `starter/inspect_db.py` shows the three planted problems: reservation 103 points at a book that does not exist (`PRAGMA foreign_key_check` reports it), reservation 104 is a second active hold on book 1, and reservation 105 has the status `unknown`.
 
+## Lab 02 specimen
+
+Each experiment in Lab 02 was run in Chromium against `specimen/index.html` to confirm the lab describes what actually happens.
+
+| Experiment | Observed |
+| --- | --- |
+| 1. Link target | Staff notes link scrolls to `#staff-notes`. With `href="#notes"` the address bar changes but the page does not move, and no element has that ID |
+| 2. Overflow | Page fits at 320, 375 and 768 px. With `width: 700px` on `.shelf` it overflows at 320 and 375 px and still fits at 768 px |
+| 3. Console | `.notes-toggle` returns the button, `.notes-button` returns `null`, and calling `addEventListener` on it throws `Cannot read properties of null (reading 'addEventListener')` |
+| 4. Attributes | `hidden`, `aria-expanded` and the label change together on each click and on Enter |
+
+The specimen and the Lab 01 playground load without errors and fit at 390 and 1280 px. The Firefox error wording was not checked.
+
 ## Not covered
 
 - A visual review of layouts beyond the overflow measurement.
