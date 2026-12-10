@@ -76,6 +76,6 @@ Have an interesting bug, a confusing piece of code or an idea for a small invest
 
 [MIT](LICENSE)
 
-## Automated verification
+## Local verification
 
-The Verify Source Lab GitHub Actions workflow checks dashboard JavaScript syntax, the case 003 mock API, case 004 SQLite reference repair and case 005 reference authorization. It runs on pushes, pull requests and manual dispatch. Intentionally broken starter exercises are excluded from passing reference checks. Browser interaction and cases 001–002 remain manually verified only; no successful run is claimed until CI reports one. See [Actions](https://github.com/katiale902/source-lab/actions).
+Install Python 3.12 and Node.js 22, then run `python3 verify.py` from the repository root (or `python verify.py` on Windows). The runner checks dashboard syntax and reference tests for cases 003–005. Intentionally broken starters are excluded. No GitHub Actions or hosted runners are required. Browser interaction and cases 001–002 still require manual checks. Successful execution has not yet been confirmed.
