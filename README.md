@@ -75,3 +75,7 @@ Have an interesting bug, a confusing piece of code or an idea for a small invest
 ## License
 
 [MIT](LICENSE)
+
+## Automated verification
+
+The Verify Source Lab GitHub Actions workflow checks dashboard JavaScript syntax, the case 003 mock API, case 004 SQLite reference repair and case 005 reference authorization. It runs on pushes, pull requests and manual dispatch. Intentionally broken starter exercises are excluded from passing reference checks. Browser interaction and cases 001–002 remain manually verified only; no successful run is claimed until CI reports one. See [Actions](https://github.com/katiale902/source-lab/actions).
