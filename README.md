@@ -17,7 +17,7 @@ Follow a browser request through the network, inspect the response and explain h
 - [Investigation notes](01-web-fundamentals/01-how-the-web-works/lab-notes.md)
 - [HTML and CSS playground](01-web-fundamentals/01-how-the-web-works/playground.html) (download and open in a browser)
 
-The introductory lab and the first four cases are available. Start with the foundation or choose an investigation below; the remaining cases are planned.
+The introductory lab and all five initial investigations are written. Start with the foundation or choose a case below. Verification is tracked separately.
 
 ## Case files
 
@@ -28,7 +28,7 @@ The introductory lab and the first four cases are available. Start with the foun
 | 002 | [The disappearing data](cases/002-disappearing-data/README.md) | JavaScript, state, persistence and data recovery | Available; browser verification pending |
 | 003 | [The broken checkout](cases/003-broken-checkout/README.md) | Simulated API responses, asynchronous JavaScript, validation and error handling | Available; verification pending |
 | 004 | [The database inconsistency](cases/004-database-inconsistency/README.md) | SQL joins, constraints, evidence preservation and data integrity | Available; verification pending |
-| 005 | The unauthorized account access | Authentication, authorization and defensive testing | Planned |
+| 005 | [The unauthorized account access](cases/005-unauthorized-account-access/README.md) | Python service logic, authorization and account isolation tests | Available; verification pending |
 
 ## How the investigations will work
 
