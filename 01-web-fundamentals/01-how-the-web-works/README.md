@@ -1,4 +1,4 @@
-# Lesson 01 — How the Web Works
+# Lab 01: How the web works
 
 **Level:** Absolute beginner | **Time:** 2–3 hours | **Status:** Ready to study
 
@@ -60,7 +60,7 @@ A desktop browser (Chrome, Edge or Firefox), its built-in developer tools, and G
 - [ ] Record one observed document request and response status.
 - [ ] Identify a heading and paragraph in the inspector.
 - [ ] Complete the request-flow explanation and lab notes.
-- [ ] Commit sanitized findings to GitHub.
+- [ ] Optional: if you forked the repository, commit your sanitized notes to your fork. Git is not required for this lab.
 
 ## Knowledge check
 1. What is the difference between the internet and the web?
@@ -72,5 +72,9 @@ A desktop browser (Chrome, Edge or Firefox), its built-in developer tools, and G
 ## References
 - [MDN: How the web works](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works)
 - [MDN: HTTP overview](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview)
+
+## Next
+
+[Lab 02: Reading the evidence](../02-reading-the-evidence/README.md) takes a working page apart with the same developer tools.
 
 [Return to Source Lab](../../README.md)

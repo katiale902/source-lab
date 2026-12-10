@@ -1,4 +1,4 @@
-# Lab Notes — How the Web Works
+# Lab notes: How the web works
 
 Status: Not completed. Fill in your own observations during the lab.
 

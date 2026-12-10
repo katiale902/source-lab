@@ -6,7 +6,7 @@ A website breaks. Data disappears. A request returns something nobody expected. 
 
 Source Lab is an open-source learning project about understanding software by investigating it. Instead of following a recipe to build another application, the idea is to read unfamiliar code, examine the evidence, form a hypothesis and find out what actually happened.
 
-No previous programming experience is required for the introductory lab. Later investigations will build on those foundations.
+No previous programming experience is required for the introductory labs. Later investigations will build on those foundations.
 
 ## Open the first file
 
@@ -17,13 +17,16 @@ Follow a browser request through the network, inspect the response and explain h
 - [Investigation notes](01-web-fundamentals/01-how-the-web-works/lab-notes.md)
 - [HTML and CSS playground](01-web-fundamentals/01-how-the-web-works/playground.html) (download and open in a browser)
 
-The introductory lab and all five initial investigations are written, and the five investigations are verified. Start with the foundation or choose a case below.
+Then [**Lab 02: Reading the evidence**](01-web-fundamentals/02-reading-the-evidence/README.md). Break a small working page in four ways and learn what each failure looks like: a link to a missing ID, a fixed width on a phone, a `null` error in the Console and a toggle's changing attributes. These are the skills Case 001 relies on.
+
+Two introductory labs and five investigations are written, and the five investigations are verified. Start with the foundation or choose a case below.
 
 ## Case files
 
 | Case | Scenario | What you investigate | Status |
 | --- | --- | --- | --- |
-| Foundation | How the web works | DNS, HTTP, HTML and browser developer tools | Available |
+| Lab 01 | How the web works | DNS, HTTP, HTML and browser developer tools | Available |
+| Lab 02 | Reading the evidence | Link targets, widths and overflow, Console errors, attributes | Available |
 | 001 | [The abandoned website](cases/001-abandoned-website/README.md) | Broken navigation, CSS, responsive layouts and DOM debugging | Available · verified |
 | 002 | [The disappearing data](cases/002-disappearing-data/README.md) | JavaScript, state, persistence and data recovery | Available · verified |
 | 003 | [The broken checkout](cases/003-broken-checkout/README.md) | Simulated API responses, asynchronous JavaScript, validation and error handling | Available · verified |
