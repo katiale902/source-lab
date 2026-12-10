@@ -17,7 +17,7 @@ Follow a browser request through the network, inspect the response and explain h
 - [Investigation notes](01-web-fundamentals/01-how-the-web-works/lab-notes.md)
 - [HTML and CSS playground](01-web-fundamentals/01-how-the-web-works/playground.html) (download and open in a browser)
 
-The introductory lab and the first two cases are available. Start with the foundation or choose an investigation below; the remaining cases are planned.
+The introductory lab and the first three cases are available. Start with the foundation or choose an investigation below; the remaining cases are planned.
 
 ## Case files
 
@@ -26,7 +26,7 @@ The introductory lab and the first two cases are available. Start with the found
 | Foundation | How the web works | DNS, HTTP, HTML and browser developer tools | Available |
 | 001 | [The abandoned website](cases/001-abandoned-website/README.md) | Broken navigation, CSS, responsive layouts and DOM debugging | Available; browser verification pending |
 | 002 | [The disappearing data](cases/002-disappearing-data/README.md) | JavaScript, state, persistence and data recovery | Available; browser verification pending |
-| 003 | The broken checkout | API responses, validation and error handling | Planned |
+| 003 | [The broken checkout](cases/003-broken-checkout/README.md) | Simulated API responses, asynchronous JavaScript, validation and error handling | Available; verification pending |
 | 004 | The database inconsistency | SQL, relationships and data integrity | Planned |
 | 005 | The unauthorized account access | Authentication, authorization and defensive testing | Planned |
 
