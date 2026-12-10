@@ -8,6 +8,12 @@ Source Lab is an open-source learning project about understanding software by in
 
 No previous programming experience is required for the introductory lab. Later investigations will build on those foundations.
 
+## Interactive case desk
+
+Open `index.html` locally in a browser to use the dashboard. Select an investigation, read its briefing, reveal hints, open starter files and reference solutions, and record findings. Notes and self-reported completion are stored in the browser when local storage is available.
+
+The dashboard is implemented; browser verification is pending. Live code editing, execution, automated grading and GitHub Pages publication are not yet available.
+
 ## Open the first file
 
 [**Lab 01: How the web works**](01-web-fundamentals/01-how-the-web-works/README.md)
