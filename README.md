@@ -1,39 +1,77 @@
 # Source Lab
 
-**Web development from first principles.**
+**Learn to code like a detective.**
 
-Understand. Design. Build.
+A website breaks. Data disappears. A request returns something nobody expected. Where do you start?
 
-Source Lab is a hands-on educational portfolio for absolute beginners, progressing from how the web works to secure full-stack applications. No prior coding knowledge is required.
+Source Lab is an open-source learning project about understanding software by investigating it. Instead of following a recipe to build another application, the idea is to read unfamiliar code, examine the evidence, form a hypothesis and find out what actually happened.
 
-## Curriculum
+No previous programming experience is required for the introductory lab. Later investigations will build on those foundations.
 
-| Weeks | Module | Topics |
-|---|---|---|
-| 1–4 | Web fundamentals | Internet, HTML, CSS, responsive design |
-| 5–8 | JavaScript | Functions, arrays, objects, DOM, events |
-| 9–12 | Frontend | Git, APIs, React, state and forms |
-| 13–16 | Backend | Servers, Node.js, REST, SQL |
-| 17–20 | Full stack | Next.js, Supabase, authentication, authorization |
-| 21–24 | Professional development | Testing, accessibility, security, deployment, capstone |
+## Open the first file
 
-## Start here
+[**Lab 01: How the web works**](01-web-fundamentals/01-how-the-web-works/README.md)
 
-[Lesson 01 — How the web works](01-web-fundamentals/01-how-the-web-works/README.md)
+Follow a browser request through the network, inspect the response and explain how a webpage reaches your screen.
 
-## Learning approach
+- [Investigation notes](01-web-fundamentals/01-how-the-web-works/lab-notes.md)
+- [HTML and CSS playground](01-web-fundamentals/01-how-the-web-works/playground.html) (download and open in a browser)
 
-One lesson, one practical project, at most six hours including documentation. Understand concepts before using frameworks. Each lesson includes vocabulary, an objective, free tools, implementation steps, a deliverable, completion criteria and a knowledge check. Publish only sanitized data; never commit secrets.
+The introductory lab is available now. The fictional debugging cases below are the next direction for the project, not completed exercises.
+
+## Case files
+
+| Case | Scenario | What you investigate | Status |
+| --- | --- | --- | --- |
+| Foundation | How the web works | DNS, HTTP, HTML and browser developer tools | Available |
+| 001 | The abandoned website | Broken navigation, CSS and responsive layouts | Planned |
+| 002 | The disappearing data | JavaScript, state and browser storage | Planned |
+| 003 | The broken checkout | API responses, validation and error handling | Planned |
+| 004 | The database inconsistency | SQL, relationships and data integrity | Planned |
+| 005 | The unauthorized account access | Authentication, authorization and defensive testing | Planned |
+
+## How the investigations will work
+
+Each case is intended to stand on its own, with a fictional brief, starter files, observations, optional hints and a way to verify the result. The objective is not simply to make the error disappear. It is to understand why it occurred.
+
+1. Read the brief and reproduce the problem.
+2. Inspect the source, logs or other supplied evidence.
+3. Write down a hypothesis and test it.
+4. Make the smallest justified repair and verify the outcome.
+5. Document the findings, including anything still uncertain.
+
+Start with browser tools and plain HTML, CSS and JavaScript. Introduce frameworks and backend tools when the problem calls for them. The longer-term path includes React, Node.js, SQL, Next.js, accessibility, testing and secure full-stack development.
+
+## Work on a case
+
+Fork or clone the repository, open the available lab and keep your own notes as you go.
+
+```sh
+git clone https://github.com/katiale902/source-lab.git
+cd source-lab
+```
+
+The introductory exercise needs a desktop browser with developer tools. Its optional playground can be opened locally without a build step. Future cases may have their own setup requirements.
+
+Use fictional data and controlled environments. Never investigate systems without authorization or publish credentials, personal information or raw sensitive network captures.
+
+## Two sides of the same problem
+
+| Project | Focus |
+| --- | --- |
+| **Source Lab** | Read, understand, debug and repair software. |
+| [**Trace Lab**](https://github.com/katiale902/trace-lab) | Digital investigations, evidence integrity and defensive security. |
+
+One explores how systems work. The other explores what they leave behind when something goes wrong.
+
+## Contribute
+
+Have an interesting bug, a confusing piece of code or an idea for a small investigation? Open an issue or send a pull request. Fictional scenarios, reproducible failures, clear explanations and thoughtful hints are especially welcome.
 
 ## References
 
-- [MDN Web Docs](https://developer.mozilla.org/)
-- [W3C](https://www.w3.org/)
-- [React](https://react.dev/)
-- [OWASP](https://owasp.org/)
+[MDN Web Docs](https://developer.mozilla.org/) · [W3C](https://www.w3.org/) · [React](https://react.dev/) · [OWASP](https://owasp.org/)
 
-## Companion project
+## License
 
-[Trace Lab](https://github.com/katiale902/trace-lab) — Cybersecurity from first principles.
-
-Source Lab explores how systems are built; Trace Lab explores how they are protected.
+[MIT](LICENSE)
