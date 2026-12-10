@@ -17,18 +17,18 @@ Follow a browser request through the network, inspect the response and explain h
 - [Investigation notes](01-web-fundamentals/01-how-the-web-works/lab-notes.md)
 - [HTML and CSS playground](01-web-fundamentals/01-how-the-web-works/playground.html) (download and open in a browser)
 
-The introductory lab and all five initial investigations are written. Start with the foundation or choose a case below. Verification is tracked separately.
+The introductory lab and all five initial investigations are written, and the five investigations are verified. Start with the foundation or choose a case below.
 
 ## Case files
 
 | Case | Scenario | What you investigate | Status |
 | --- | --- | --- | --- |
 | Foundation | How the web works | DNS, HTTP, HTML and browser developer tools | Available |
-| 001 | [The abandoned website](cases/001-abandoned-website/README.md) | Broken navigation, CSS, responsive layouts and DOM debugging | Available; browser verification pending |
-| 002 | [The disappearing data](cases/002-disappearing-data/README.md) | JavaScript, state, persistence and data recovery | Available; browser verification pending |
-| 003 | [The broken checkout](cases/003-broken-checkout/README.md) | Simulated API responses, asynchronous JavaScript, validation and error handling | Available; verification pending |
-| 004 | [The database inconsistency](cases/004-database-inconsistency/README.md) | SQL joins, constraints, evidence preservation and data integrity | Available; verification pending |
-| 005 | [The unauthorized account access](cases/005-unauthorized-account-access/README.md) | Python service logic, authorization and account isolation tests | Available; verification pending |
+| 001 | [The abandoned website](cases/001-abandoned-website/README.md) | Broken navigation, CSS, responsive layouts and DOM debugging | Available · verified |
+| 002 | [The disappearing data](cases/002-disappearing-data/README.md) | JavaScript, state, persistence and data recovery | Available · verified |
+| 003 | [The broken checkout](cases/003-broken-checkout/README.md) | Simulated API responses, asynchronous JavaScript, validation and error handling | Available · verified |
+| 004 | [The database inconsistency](cases/004-database-inconsistency/README.md) | SQL joins, constraints, evidence preservation and data integrity | Available · verified |
+| 005 | [The unauthorized account access](cases/005-unauthorized-account-access/README.md) | Python service logic, authorization and account isolation tests | Available · verified |
 
 ## How the investigations will work
 
@@ -78,4 +78,8 @@ Have an interesting bug, a confusing piece of code or an idea for a small invest
 
 ## Local verification
 
-Install Python 3.12 and Node.js 22, then run `python3 verify.py` from the repository root (or `python verify.py` on Windows). The runner checks dashboard syntax and reference tests for cases 003–005. Intentionally broken starters are excluded. No GitHub Actions or hosted runners are required. Browser interaction and cases 001–002 still require manual checks. Successful execution has not yet been confirmed.
+Install Python 3.12 or newer and Node.js 22, then run `python3 verify.py` from the repository root (or `python verify.py` on Windows). The runner checks dashboard syntax and the reference tests for cases 003–005. No GitHub Actions or hosted runners are required.
+
+For the browser cases, `python3 tools/browser_checks.py` automates the checks in each case's `verification.md`. It confirms that every reference solution passes and that every starter is still broken in the way its brief describes. It needs Playwright, installed once with `python3 -m pip install playwright && python3 -m playwright install chromium`.
+
+Both runners passed on 10 December 2026. See [VERIFICATION.md](VERIFICATION.md) for the results and what was not covered.
