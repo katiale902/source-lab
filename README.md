@@ -17,14 +17,14 @@ Follow a browser request through the network, inspect the response and explain h
 - [Investigation notes](01-web-fundamentals/01-how-the-web-works/lab-notes.md)
 - [HTML and CSS playground](01-web-fundamentals/01-how-the-web-works/playground.html) (download and open in a browser)
 
-The introductory lab is available now. The fictional debugging cases below are the next direction for the project, not completed exercises.
+The introductory lab and [Case 001: The abandoned website](cases/001-abandoned-website/README.md) are available. Start with either one; the remaining cases are planned.
 
 ## Case files
 
 | Case | Scenario | What you investigate | Status |
 | --- | --- | --- | --- |
 | Foundation | How the web works | DNS, HTTP, HTML and browser developer tools | Available |
-| 001 | The abandoned website | Broken navigation, CSS and responsive layouts | Planned |
+| 001 | [The abandoned website](cases/001-abandoned-website/README.md) | Broken navigation, CSS, responsive layouts and DOM debugging | Available; browser verification pending |
 | 002 | The disappearing data | JavaScript, state and browser storage | Planned |
 | 003 | The broken checkout | API responses, validation and error handling | Planned |
 | 004 | The database inconsistency | SQL, relationships and data integrity | Planned |
@@ -32,7 +32,7 @@ The introductory lab is available now. The fictional debugging cases below are t
 
 ## How the investigations will work
 
-Each case is intended to stand on its own, with a fictional brief, starter files, observations, optional hints and a way to verify the result. The objective is not simply to make the error disappear. It is to understand why it occurred.
+Each case is designed to stand on its own, with a fictional brief, starter files, observations, optional hints and a way to verify the result. The objective is not simply to make the error disappear. It is to understand why it occurred.
 
 1. Read the brief and reproduce the problem.
 2. Inspect the source, logs or other supplied evidence.
