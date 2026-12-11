@@ -86,3 +86,7 @@ Install Python 3.12 or newer and Node.js 22, then run `python3 verify.py` from t
 For the browser cases, `python3 tools/browser_checks.py` automates the checks in each case's `verification.md`. It confirms that every reference solution passes and that every starter is still broken in the way its brief describes. It needs Playwright, installed once with `python3 -m pip install playwright && python3 -m playwright install chromium`.
 
 Both runners passed on 10 December 2026. See [VERIFICATION.md](VERIFICATION.md) for the results and what was not covered.
+
+### Case desk notebook recovery (review branch)
+
+The dashboard validates saved notebook containers, accepts only known case IDs, bounds note lengths and hint counts, and preserves unreadable storage instead of overwriting it. In recovery mode edits are temporary; export the original `source-lab-v1` value in browser developer tools before resetting that key. This is local browser storage, not encrypted or synchronized. Implementation is proposed in this branch; browser verification and deployment are not yet confirmed. The December 10 verification report refers to the earlier case exercises, not this change.
