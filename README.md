@@ -90,3 +90,5 @@ Both runners passed on 10 December 2026. See [VERIFICATION.md](VERIFICATION.md) 
 ### Case desk notebook recovery (review branch)
 
 The dashboard validates saved notebook containers, accepts only known case IDs, bounds note lengths and hint counts, and preserves unreadable storage instead of overwriting it. In recovery mode edits are temporary; export the original `source-lab-v1` value in browser developer tools before resetting that key. This is local browser storage, not encrypted or synchronized. Implementation is proposed in this branch; browser verification and deployment are not yet confirmed. The December 10 verification report refers to the earlier case exercises, not this change.
+
+Optional notebook regression checks: after installing Playwright and Chromium as above, run `python3 tools/notebook_checks.py`. The proposed suite uses synthetic notes and disposable browser contexts to check persistence, case separation, malformed snapshot preservation, separate profile isolation and storage write failure. It has not yet been executed; it does not establish sandboxing of arbitrary learner code.
