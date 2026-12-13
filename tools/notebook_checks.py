@@ -26,13 +26,16 @@ async def main():
             await page.locator("#notes").fill("Synthetic case one")
             await page.locator("#complete").click()
             await page.locator("#reveal").click()
+            revealed = await page.locator("#hints").inner_text()
+            assert revealed.strip() and revealed != "No hints revealed."
             await page.locator("#cases button").nth(1).click()
+            await expect(page.locator("#hints")).to_have_text("No hints revealed.")
             await expect(page.locator("#notes")).to_have_value("")
             await page.locator("#notes").fill("Synthetic case two")
             await page.reload()
             await expect(page.locator("#notes")).to_have_value("Synthetic case one")
             await expect(page.locator("#count")).to_have_text("1 of 5 complete")
-            await expect(page.locator("#hints")).not_to_have_text("No hints revealed.")
+            await expect(page.locator("#hints")).to_have_text(revealed)
             await page.locator("#cases button").nth(1).click()
             await expect(page.locator("#notes")).to_have_value("Synthetic case two")
             print("PASS persistence and case separation")
@@ -64,6 +67,22 @@ async def main():
             assert await page.evaluate("key => localStorage.getItem(key)", KEY) is None
             print("PASS storage write failure warning")
             await denied.close()
+            unreadable = await context()
+            await unreadable.add_init_script("""(() => {
+                const original = Storage.prototype.getItem;
+                Storage.prototype.getItem = function(key) {
+                    if (key === 'source-lab-v1') throw new DOMException('Synthetic read denial', 'SecurityError');
+                    return original.call(this, key);
+                };
+            })()""")
+            page = await unreadable.new_page()
+            await page.goto(url)
+            await expect(page.locator("#storage-status")).to_contain_text("temporary")
+            await page.locator("#notes").fill("Synthetic read denial note")
+            await expect(page.locator("#notes")).to_have_value("Synthetic read denial note")
+            assert await page.evaluate("key => Object.keys(localStorage).includes(key)", KEY) is False
+            print("PASS storage read denial prevents writes")
+            await unreadable.close()
             await browser.close()
     finally:
         server.shutdown()
