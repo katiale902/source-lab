@@ -107,3 +107,6 @@ Optional notebook regression checks: after installing Playwright and Chromium as
 ## Design standard
 
 See [DESIGN.md](DESIGN.md) for the project-specific visual contract and [portfolio UI/UX workflow](.agents/skills/portfolio-ui-ux/SKILL.md) for interface changes and review.
+## Optional investigation: the missing receipt
+
+[Follow the request evidence](labs/receipt-investigation/README.md) to correlate fictional software logs, identify a recorded error, and distinguish it from evidence of denied access. No live system or personal data is involved. Run the local reference tests in the lab directory.
