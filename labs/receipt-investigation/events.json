@@ -1,0 +1,38 @@
+[
+  {
+    "request": "R-18",
+    "sequence": 3,
+    "component": "receipt",
+    "outcome": "ok"
+  },
+  {
+    "request": "R-17",
+    "sequence": 3,
+    "component": "checkout",
+    "outcome": "error"
+  },
+  {
+    "request": "R-17",
+    "sequence": 1,
+    "component": "authorization",
+    "outcome": "ok"
+  },
+  {
+    "request": "R-18",
+    "sequence": 1,
+    "component": "authorization",
+    "outcome": "ok"
+  },
+  {
+    "request": "R-17",
+    "sequence": 2,
+    "component": "inventory",
+    "outcome": "error"
+  },
+  {
+    "request": "R-18",
+    "sequence": 2,
+    "component": "inventory",
+    "outcome": "ok"
+  }
+]
