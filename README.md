@@ -114,3 +114,6 @@ See [DESIGN.md](DESIGN.md) for the project-specific visual contract and [portfol
 ## Optional investigation: the misleading instruction
 
 [Open the interactive trust-boundary lab](labs/agent-trust/index.html) or [read the exercise](labs/agent-trust/README.md). Four fictional scenarios help distinguish an authorized operation from instructions in untrusted data. No actual actions, accounts or network calls. The main local verifier now includes this lab and the receipt investigation.
+
+## Optional investigation: code structure
+[Open the expression explorer](labs/code-structure/index.html) to inspect tokens, syntax trees, precedence and diagnostics without executing input. Six regression checks cover the bounded grammar; browser review remains pending.
