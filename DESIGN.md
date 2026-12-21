@@ -25,3 +25,7 @@ Interactive code investigation academy; use evidence-first lesson layouts, reada
 ## Design process
 
 Use [portfolio UI/UX skill](.agents/skills/portfolio-ui-ux/SKILL.md). The [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) and [Awesome DESIGN.md](https://github.com/VoltAgent/awesome-design-md) resources inform the workflow; they do not override owner-approved branding. Keep this file current with accepted decisions, not speculative proposals.
+
+## Taste-informed creative quality
+
+Apply the [portfolio Taste workflow](.agents/skills/portfolio-taste/SKILL.md) to art direction, responsive composition and interface writing. Use interactive investigation lessons with readable code, evidence, accessible progress and safe synthetic examples. Existing approved tokens and assets remain authoritative; document actual visual verification.
