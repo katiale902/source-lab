@@ -1,0 +1,2 @@
+# Investigation: two tickets with the same ID
+A fictional shop and magazine both have ticket T-01. Investigate why scoping by ticket ID alone would change the wrong ticket. Run `python queue_model.py` then `python -m unittest -v` from this directory. Read the tests and intentionally replace the tuple key with a bare ID in a scratch copy; explain the failing isolation test. Next attempt an invalid status and a stale update, and describe why both must fail. Restore the reference implementation. No external service, real data, or deployment.
