@@ -33,6 +33,10 @@ Two introductory labs and five investigations are written, and the five investig
 | 004 | [The database inconsistency](cases/004-database-inconsistency/README.md) | SQL joins, constraints, evidence preservation and data integrity | Available · verified |
 | 005 | [The unauthorized account access](cases/005-unauthorized-account-access/README.md) | Python service logic, authorization and account isolation tests | Available · verified |
 
+## Optional lab: responsive prototypes
+
+[Build and investigate a lightweight prototype](labs/responsive-prototype/README.md) using fluid CSS Grid, local HTML sections and allowlisted fragment navigation. No dependencies, remote partials or real personal data.
+
 ## How the investigations will work
 
 Each case is designed to stand on its own, with a fictional brief, starter files, observations, optional hints and a way to verify the result. The objective is not simply to make the error disappear. It is to understand why it occurred.

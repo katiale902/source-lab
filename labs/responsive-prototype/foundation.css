@@ -1,0 +1,17 @@
+/* Haus UI experiment: original responsive primitives. No reset of browser focus. */
+:root{color-scheme:light;--paper:#f7f5ef;--ink:#252326;--muted:#665e65;--accent:#713b62;--line:#c9bdc5;--gap:clamp(.75rem,2vw,1.25rem);--pad:clamp(1rem,4vw,3rem)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
+.shell{width:min(100%,68rem);margin-inline:auto;padding:var(--pad)}
+h1{font:500 clamp(2rem,7vw,4rem)/1.1 Georgia,serif;margin-block:.4em}
+h2{font-size:clamp(1.4rem,4vw,2rem);line-height:1.2}
+p{max-width:65ch}
+a{color:var(--accent);overflow-wrap:anywhere}
+nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:var(--gap);margin-block:1.5rem}
+nav a{display:flex;align-items:center;min-height:44px;padding:.55rem .75rem;text-decoration:none;border:1px solid var(--line);border-radius:.35rem}
+nav a[aria-current=page]{border-color:var(--accent);background:var(--accent);color:white}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:var(--gap)}
+.card{min-width:0;padding:1rem;border:1px solid var(--line);border-radius:.5rem;background:white;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:no-preference){nav a{transition:background-color .12s,color .12s}}

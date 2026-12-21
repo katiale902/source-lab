@@ -13,6 +13,7 @@ def main():
         return 1
     checks = [
         ([node, '--check', 'dashboard.js'], ROOT),
+        ([node, '--test', 'labs/responsive-prototype/prototype.test.cjs'], ROOT),
         ([node, '--test', 'cases/003-broken-checkout/tests/api.test.cjs'], ROOT),
         ([sys.executable, '-m', 'unittest', 'discover', '-s', 'tests', '-v'], ROOT / 'cases/004-database-inconsistency'),
         ([sys.executable, '-m', 'unittest', 'discover', '-s', 'solution', '-v'], ROOT / 'cases/005-unauthorized-account-access'),
