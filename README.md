@@ -37,6 +37,10 @@ Two introductory labs and five investigations are written, and the five investig
 
 [Build and investigate a lightweight prototype](labs/responsive-prototype/README.md) using fluid CSS Grid, local HTML sections and allowlisted fragment navigation. No dependencies, remote partials or real personal data.
 
+## Optional lab: compiler diagnostics and type checking
+
+[Catch the bug before execution](labs/compiler-diagnostics/README.md) explores syntax trees, pure type inference and precise error messages with a fictional, non-executing expression checker. No Elm or Haskell installation is needed.
+
 ## How the investigations will work
 
 Each case is designed to stand on its own, with a fictional brief, starter files, observations, optional hints and a way to verify the result. The objective is not simply to make the error disappear. It is to understand why it occurred.
