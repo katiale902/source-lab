@@ -14,6 +14,8 @@ def main():
     checks = [
         ([node, '--test', 'labs/code-structure/parser.test.cjs'], ROOT),
         ([node, '--check', 'dashboard.js'], ROOT),
+        ([node, '--test', 'labs/prompt-design/prompt.test.cjs'], ROOT),
+        ([node, '--check', 'labs/prompt-design/lab.js'], ROOT),
         ([node, '--test', 'labs/agent-trust/policy.test.cjs'], ROOT),
         ([sys.executable, '-m', 'unittest', 'discover', '-s', '.', '-p', 'test_*.py', '-v'], ROOT / 'labs/receipt-investigation'),
         ([node, '--test', 'labs/responsive-prototype/prototype.test.cjs'], ROOT),

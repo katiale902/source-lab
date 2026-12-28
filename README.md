@@ -33,6 +33,10 @@ Two introductory labs and five investigations are written, and the five investig
 | 004 | [The database inconsistency](cases/004-database-inconsistency/README.md) | SQL joins, constraints, evidence preservation and data integrity | Available · verified |
 | 005 | [The unauthorized account access](cases/005-unauthorized-account-access/README.md) | Python service logic, authorization and account isolation tests | Available · verified |
 
+## Optional lab: prompt investigation
+
+[Practice writing testable AI assignments](labs/prompt-design/README.md) with a local interactive builder, synthetic evidence, explicit boundaries and a structure checklist. No model or API is invoked; the checklist is not a safety or quality score.
+
 ## Optional lab: responsive prototypes
 
 [Build and investigate a lightweight prototype](labs/responsive-prototype/README.md) using fluid CSS Grid, local HTML sections and allowlisted fragment navigation. No dependencies, remote partials or real personal data.
