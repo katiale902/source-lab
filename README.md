@@ -8,6 +8,10 @@ Source Lab is an open-source learning project about understanding software by in
 
 No previous programming experience is required for the introductory labs. Later investigations will build on those foundations.
 
+**Want to help?** [Try the first two labs as a beginner](https://github.com/katiale902/source-lab/issues/22). Tell us where the instructions made sense, where you got stuck, and what helped you solve the mystery.
+
+[More projects by Katia](https://github.com/katiale902)
+
 ## Open the first file
 
 [**Lab 01: How the web works**](01-web-fundamentals/01-how-the-web-works/README.md)
